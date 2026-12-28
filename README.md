@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Currently I'm working as SWE @ [Tela](https://tela.com/) and developing [GerenciPro](https://gerencipro.com.br/). GerenciPro started to aid my wife business and I'm expanding it to help more business owners.
+Currently I'm working as SWE @ [Tela](https://tela.com/) and developing [Anotinha](https://anotinha.com.br?ref=github-profile). Anotinha started as a small personal project to track my groceries prices, but i decided to make it free to use to create a "price community" to help people find deals and help them track their groceries too.
 
 Some fun facts about me:
 - I'm `${new Date().getFullYear()} - 1994` years old
