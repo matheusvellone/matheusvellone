@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contato de Matheus Vellone</title>
+<meta name="description" content="Precisa de consultoria? Fale com o Matheus Vellone.">
+<link rel="canonical" href="https://matheus.id/pt/contato/">
+<link rel="alternate" hreflang="en" href="https://matheus.id/contact/">
+<link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/contato/">
+<link rel="alternate" hreflang="x-default" href="https://matheus.id/contact/">
+<link rel="icon" href="/avatar.jpg">
+<meta property="og:title" content="Contato de Matheus Vellone">
+<meta property="og:description" content="Precisa de consultoria? Fale com o Matheus Vellone.">
+<meta property="og:url" content="https://matheus.id/pt/contato/">
+<meta property="og:image" content="https://matheus.id/avatar.jpg">
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script defer src="https://track.matheus.id/api/script.js" data-site-id="9bb6ef9f8c95"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="/pt/">matheus.id</a>
+<nav aria-label="Páginas"><a href="/pt/">Início</a><a href="/pt/experiencias/">Experiências</a><a href="/pt/contato/" aria-current="page">Contato</a></nav>
+<a class="lang" href="/contact/" lang="en" hreflang="en">English</a>
+<button class="switch" type="button" data-lamp aria-label="Apagar ou acender a luz"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 1v5M5 15q7-17 14 0z" fill="currentColor" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="18" r="3.5" fill="var(--lamp)"/></svg></button>
+</header>
+<main>
+<h1>Precisa de consultoria?</h1>
+<p class="intro">Me conta o que você precisa por aqui, e eu respondo no seu email.</p>
+<form action="https://api.web3forms.com/submit" method="post">
+<input type="hidden" name="access_key" value="a4f4cd69-30f4-4289-9b28-735ee57705dc">
+<input type="hidden" name="subject" value="Consultoria pelo matheus.id">
+<input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off">
+<label>Nome<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Mensagem<textarea name="message" required></textarea></label>
+<button>Enviar</button>
+<p role="status"></p>
+</form>
+</main>
+<script>
+const form = document.querySelector("form"), button = form.querySelector("button"), status = form.querySelector("[role=status]");
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  button.disabled = true;
+  status.textContent = "Enviando…";
+  try {
+    const response = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+    if (!response.ok) throw new Error(response.status);
+    form.reset();
+    status.textContent = "Mensagem enviada. Respondo no seu email.";
+  } catch {
+    status.textContent = "Não consegui enviar. Tenta de novo ou me chama no LinkedIn.";
+  }
+  button.disabled = false;
+});
+</script>
+</body>
+</html>
