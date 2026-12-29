@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://matheus.id/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://matheus.id/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://matheus.id/"/>
+</url>
+<url>
+<loc>https://matheus.id/pt/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://matheus.id/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://matheus.id/"/>
+</url>
+<url>
+<loc>https://matheus.id/experience/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://matheus.id/experience/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/experiencias/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://matheus.id/experience/"/>
+</url>
+<url>
+<loc>https://matheus.id/pt/experiencias/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://matheus.id/experience/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/experiencias/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://matheus.id/experience/"/>
+</url>
+<url>
+<loc>https://matheus.id/contact/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://matheus.id/contact/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/contato/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://matheus.id/contact/"/>
+</url>
+<url>
+<loc>https://matheus.id/pt/contato/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://matheus.id/contact/"/>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/contato/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://matheus.id/contact/"/>
+</url>
+</urlset>

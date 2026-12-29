@@ -40,10 +40,10 @@ dd { color: var(--soft); }
 .cta { margin-top: 40px; font-size: 19px; }
 
 .head { margin-bottom: 24px; }
-.head h1 { font: 600 30px/1.2 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 .head p { color: var(--soft); margin-top: 6px; }
 .trace { --n: 180; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .axis { position: relative; height: 34px; margin-left: 230px; border-left: 1px solid var(--line); }
+.axis b { position: absolute; right: 100%; width: 230px; padding-left: 14px; font: 600 14px/34px ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 .axis span { position: absolute; left: calc(var(--s) / var(--n) * 100%); padding: 5px 6px; color: var(--soft); font-size: 14px; }
 details { border-top: 1px solid var(--line); }
 .job { --c: var(--job); } .own { --c: var(--own); } .edu { --c: var(--edu); }
@@ -84,7 +84,7 @@ form button:disabled { opacity: .6; cursor: default; }
   .likes, .info { grid-template-columns: 1fr; }
   .info { gap: 6px; }
   .axis { margin-left: 0; border-left: 0; }
-  .axis span:nth-child(even) { display: none; }
+  .axis b, .axis span:nth-of-type(even) { display: none; }
   summary { grid-template-columns: 1fr; padding: 6px 0 10px; }
   .name { line-height: 26px; }
   .sub .name { padding-left: 28px; }
