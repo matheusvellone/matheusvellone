@@ -5,11 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Experiências de Matheus Vellone</title>
 <meta name="description" content="Empregos, projetos próprios e estudo do Matheus Vellone desde 2012, num trace.">
-<link rel="canonical" href="https://matheus.id/experiencias/">
+<link rel="canonical" href="https://matheus.id/pt/experiencias/">
+<link rel="alternate" hreflang="en" href="https://matheus.id/experience/">
+<link rel="alternate" hreflang="pt-BR" href="https://matheus.id/pt/experiencias/">
+<link rel="alternate" hreflang="x-default" href="https://matheus.id/experience/">
 <link rel="icon" href="/avatar.jpg">
 <meta property="og:title" content="Experiências de Matheus Vellone">
 <meta property="og:description" content="Empregos, projetos próprios e estudo do Matheus Vellone desde 2012, num trace.">
-<meta property="og:url" content="https://matheus.id/experiencias/">
+<meta property="og:url" content="https://matheus.id/pt/experiencias/">
 <meta property="og:image" content="https://matheus.id/avatar.jpg">
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/style.css">
@@ -17,16 +20,18 @@
 </head>
 <body>
 <header>
-<a class="brand" href="/">matheus.id</a>
-<nav aria-label="Páginas"><a href="/">Início</a><a href="/experiencias/" aria-current="page">Experiências</a><a href="/contato/">Contato</a></nav>
+<a class="brand" href="/pt/">matheus.id</a>
+<nav aria-label="Páginas"><a href="/pt/">Início</a><a href="/pt/experiencias/" aria-current="page">Experiências</a><a href="/pt/contato/">Contato</a></nav>
+<a class="lang" href="/experience/" lang="en" hreflang="en">English</a>
 <button class="switch" type="button" data-lamp aria-label="Apagar ou acender a luz"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 1v5M5 15q7-17 14 0z" fill="currentColor" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="18" r="3.5" fill="var(--lamp)"/></svg></button>
 </header>
 <main>
 <div class="head"><h1>matheus.carreira</h1><p><span id="total">Desde 2012</span>. Clique num span pra ver os detalhes.</p></div>
 <div class="trace"><div class="axis" aria-hidden="true"></div>
-<details name="span" class="edu" data-s="0" data-e="60" style="--s:0;--e:60"><summary><span class="name">UEL</span><span class="track"><span class="bar"></span><span class="time">2012 a 2016</span></span></summary><div class="info"><p><strong>Ciência da Computação</strong><br>2012 a 2016</p><p>Bacharelado na Universidade Estadual de Londrina. Antes, fiz o técnico em Informática no CEP, de 2010 a 2011.</p></div></details>
+<details name="span" class="edu" data-s="0" data-e="52" style="--s:0;--e:52"><summary><span class="name">UEL</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>Ciência da Computação</strong><br>jan 2012 a abr 2016</p><p>Bacharelado na Universidade Estadual de Londrina. Antes, fiz o técnico em Informática no CEP, de 2010 a 2011.</p></div></details>
 <details name="span" class="job" data-s="22" data-e="34" style="--s:22;--e:34"><summary><span class="name">TOP2016</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>Estagiário</strong><br>nov 2013 a out 2014</p><p>Sistema de controle de bolsistas do projeto Talento Olímpico do Paraná, em CakePHP.</p></div></details>
 <details name="span" class="own" data-s="26" data-e="37" style="--s:26;--e:37"><summary><span class="name">FelintoVellone</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>Desenvolvedor de jogos</strong><br>mar 2014 a jan 2015</p><p>Projeto pessoal de jogos em Unity3D.</p></div></details>
+<details name="span" class="own" data-s="27" data-e="74" style="--s:27;--e:74"><summary><span class="name">SteamCouponFinder</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>Criador</strong><br>abr 2014 a fev 2018</p><p>Um site que ajudava usuários da Steam a encontrar e trocar cupons de desconto dos jogos que queriam. Passou de 1.200 usuários.</p></div></details>
 <details name="span" class="job" data-s="55" data-e="70" style="--s:55;--e:70"><summary><span class="name">WDNA</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>Desenvolvedor</strong><br>ago 2016 a out 2017</p><p>Plataforma SaaS de e-commerce em Laravel e serviços serverless em Node.js, na AWS.</p></div></details>
 <details name="span" class="job" data-s="69" data-e="162" style="--s:69;--e:162"><summary><span class="name">Pagar.me/Stone</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>De engenheiro a Staff SWE</strong><br>out 2017 a jun 2025</p><p>Entrei no backend dos produtos pra marketplaces, liderei o time e depois fui cuidar da operação financeira.</p></div></details>
 <details name="span" class="job sub" data-s="69" data-e="91" style="--s:69;--e:91"><summary><span class="name">Engenheiro de software</span><span class="track"><span class="bar"></span><span class="time"></span></span></summary><div class="info"><p><strong>Engenheiro de software</strong><br>out 2017 a jul 2019</p><p>Produtos novos pra marketplaces, manutenção dos que já existiam e atuação nos alertas.</p></div></details>
@@ -46,8 +51,8 @@ const trace = document.querySelector(".trace"), axis = trace.querySelector(".axi
 trace.style.setProperty("--n", months);
 const length = (total) => [[Math.floor(total / 12), "a"], [total % 12, "m"]].filter(([n]) => n).map(([n, unit]) => n + unit).join(" ");
 for (const span of trace.querySelectorAll("details")) {
-  const start = Number(span.dataset.s), end = Number(span.dataset.e ?? months), label = span.querySelector(".time");
-  if (!label.textContent) label.textContent = length(end - start) + (span.dataset.e ? "" : ", em execução");
+  const start = Number(span.dataset.s), end = Number(span.dataset.e ?? months);
+  span.querySelector(".time").textContent = length(end - start) + (span.dataset.e ? "" : ", em execução");
   if (end / months > 0.8) span.classList.add("late");
 }
 for (let year = 2012; year <= now.getFullYear(); year += 2) {
@@ -56,7 +61,7 @@ for (let year = 2012; year <= now.getFullYear(); year += 2) {
   tick.style.setProperty("--s", (year - 2012) * 12);
   axis.append(tick);
 }
-document.querySelector("#total").textContent = "Desde 2012, com " + trace.querySelectorAll(".live").length + " spans ainda abertos";
+document.querySelector("#total").textContent += ", com " + trace.querySelectorAll(".live").length + " spans ainda abertos";
 </script>
 </body>
 </html>
